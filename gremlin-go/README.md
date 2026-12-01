@@ -44,7 +44,7 @@ package main
 
 import (
 	"fmt"
-	"github.com/apache/tinkerpop/gremlin-go/v3/driver"
+	"github.com/suyashrawat-zoman/tinkerpop/gremlin-go/v3/driver"
 )
 
 func main() {
@@ -151,7 +151,7 @@ Or with aliases
 results, err := g.V().HasLabel("person").Has("age", __.Is(gt(30))).Order().By("age", order.Desc).ToList()
 ```
 
-*List of all exports can be found at [pkg.go.dev](https://pkg.go.dev/github.com/apache/tinkerpop/gremlin-go/v3/driver)*
+*List of all exports can be found at [pkg.go.dev](https://pkg.go.dev/github.com/suyashrawat-zoman/tinkerpop/gremlin-go/v3/driver)*
 
 ### Supported Data Types
 The `Go` driver supports all of the core GraphBinary data types.

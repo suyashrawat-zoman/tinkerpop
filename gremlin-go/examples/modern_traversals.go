@@ -23,7 +23,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/apache/tinkerpop/gremlin-go/v3/driver"
+	"github.com/suyashrawat-zoman/tinkerpop/gremlin-go/v3/driver"
 )
 
 var __ = gremlingo.T__

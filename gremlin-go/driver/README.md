@@ -30,9 +30,9 @@
 
 To install the Gremlin-Go as a dependency for your project, run the following in the root directory of your project that contains your `go.mod` file:
 
-`go get github.com/apache/tinkerpop/gremlin-go/v3[optionally append @<version>, such as @v3.5.3 - note this requires GO111MODULE=on]`
+`go get github.com/suyashrawat-zoman/tinkerpop/gremlin-go/v3[optionally append @<version>, such as @v3.5.3 - note this requires GO111MODULE=on]`
 
-Available versions can be found at [pkg.go.dev](https://pkg.go.dev/github.com/apache/tinkerpop/gremlin-go/v3/driver?tab=versions).
+Available versions can be found at [pkg.go.dev](https://pkg.go.dev/github.com/suyashrawat-zoman/tinkerpop/gremlin-go/v3/driver?tab=versions).
 
 After running the `go get` command, your `go.mod` file should contain something similar to the following:
 
@@ -41,7 +41,7 @@ module gremlin-go-example
 
 go 1.25
 
-require github.com/apache/tinkerpop/gremlin-go/v3 v<version>
+require github.com/suyashrawat-zoman/tinkerpop/gremlin-go/v3 v<version>
 ```
 
 If it does, then this means Gremlin-Go was successfully installed as a dependency of your project.
